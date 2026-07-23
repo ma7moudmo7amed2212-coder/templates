@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>SMS Spam Detector - Landing Page</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #4f46e5, #6366f1, #818cf8);
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      text-align: center;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 25px;
+      box-shadow: 0 10px 45px rgba(0, 0, 0, 0.25);
+      backdrop-filter: blur(8px);
+      animation: fadeIn 0.8s ease;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 20px;
+      margin-bottom: 30px;
+      line-height: 1.7;
+    }
+
+    .btn {
+      padding: 15px 35px;
+      background: #ffffff;
+      color: #4f46e5;
+      font-size: 20px;
+      border-radius: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.3s ease;
+      box-shadow: 0 6px 18px rgba(255,255,255,0.3);
+    }
+
+    .btn:hover {
+      background: #e0e7ff;
+      transform: scale(1.05);
+    }
+
+    .features {
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+    }
+
+    .feature-box {
+      background: rgba(255,255,255,0.15);
+      padding: 25px;
+      width: 260px;
+      border-radius: 18px;
+      text-align: center;
+      box-shadow: 0 5px 25px rgba(0,0,0,0.15);
+      backdrop-filter: blur(5px);
+      transition: 0.3s ease;
+    }
+
+    .feature-box:hover {
+      transform: translateY(-5px);
+      background: rgba(255,255,255,0.25);
+    }
+
+    .feature-title {
+      font-size: 22px;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <h1>🔍 كاشف الرسائل المزعجة SMS</h1>
+    <p>
+      اكتشف إذا كانت رسالتك **Spam أو Ham** باستخدام الذكاء الاصطناعي.  
+      نظام دقيق، سريع، وسهل الاستخدام.
+    </p>
+
+    <!-- زر يودّي لصفحة التوقع الخاصة بك -->
+    <a href="/predict" class="btn">ابدأ الآن</a>
+
+    <!-- مميزات الخدمة -->
+    <div class="features">
+      <div class="feature-box">
+        <div class="feature-title">⚡ سرعة عالية</div>
+        <p>تحليل الرسالة في أقل من ثانية.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-title">🎯 دقة ممتازة</div>
+        <p>نماذج مدربة على آلاف الرسائل.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-title">🔐 خصوصية تامة</div>
+        <p>النظام لا يخزن أي بيانات من رسائلك.</p>
+      </div>
+
+      <div class="feature-box">
+        <div class="feature-title">🌐 سهل الاستخدام</div>
+        <p>واجهة بسيطة تعمل من أي جهاز.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
